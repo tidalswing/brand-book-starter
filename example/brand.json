@@ -1,0 +1,13 @@
+{
+  "name": "Breakwater Works",
+  "tagline": "Keep the next step in view.",
+  "description": "A fictional fieldwork toolkit for people who carry a project from a rough sketch to a finished thing.",
+  "colors": {
+    "canvas": "#0D1823",
+    "ink": "#ECF6FA",
+    "surface": "#172A38",
+    "muted": "#B1CBD8",
+    "accent": "#79E3DF",
+    "on_accent": "#0D1823"
+  }
+}
