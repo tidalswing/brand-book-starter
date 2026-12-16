@@ -22,4 +22,8 @@ The checker validates the example token format and verifies a minimum 4.5:1 cont
 
 Breakwater Works is a fictional example, not a customer or an official brand guide for its creator. The example uses system fonts and an original abstract contour mark. No partner logos or proprietary product materials are bundled. Keep private customer guides, assets, and unpublished work in an approved private workspace.
 
+## How it fits with Quotient
+
+Use the brand book on its own or hand it to any assistant. In an optional paid [Quotient](https://quotient.technology/) setup, the same brief can guide teams and agents without tying your standards to a model.
+
 By [Tidal Swing](https://tidalswing.com). Browse the [open-source library](https://github.com/tidalswing).
